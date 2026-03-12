@@ -1,0 +1,8 @@
+{
+  "name": "Tenant B",
+  "logo": "/logos/logoB.png",
+ "colors": {
+    "sidebarBg": "yellow",
+    "sidebarText": "black"
+  }
+}
