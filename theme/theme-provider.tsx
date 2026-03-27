@@ -17,7 +17,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     const [tenant, setTenant] = useState<string | null>(null);
     useEffect(() => {
         const savedTenant = localStorage.getItem("selectedTenant");
-
+        console.log("savedtenant",savedTenant)
         if (savedTenant) {
             setTenant(savedTenant);
         }
@@ -39,7 +39,6 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
         const theme = themes[tenant];
         root.style.setProperty("--sidebar-bg", theme.colors.sidebarBg);
         root.style.setProperty("--sidebar-text", theme.colors.sidebarText);
-        // root.style.setProperty("--border-radius", null);
 
         localStorage.setItem("selectedTenant", tenant);
 

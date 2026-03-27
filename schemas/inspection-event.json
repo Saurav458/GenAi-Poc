@@ -1,0 +1,55 @@
+{
+  "pages": [
+    {
+      "title": "Inspection Details",
+      "sections": [
+        {
+          "title": "Event Details",
+          "fields": [
+            {
+              "name": "title",
+              "label": "Event Title",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "description",
+              "label": "Description",
+              "type": "textarea"
+            },
+            {
+              "name": "rootCause",
+              "label": "Root Cause",
+              "type": "textarea",
+              "visibleIf": {
+                "field": "severity",
+                "operator": "equals",
+                "value": "High"
+              }
+            },
+            {
+              "name": "severity",
+              "label": "Severity",
+              "type": "select",
+              "options": [
+                "Low",
+                "Medium",
+                "High"
+              ]
+            },
+            {
+              "name": "eventDate",
+              "label": "Event Date",
+              "type": "date"
+            },
+            {
+              "name": "isCritical",
+              "label": "Critical Event",
+              "type": "checkbox"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

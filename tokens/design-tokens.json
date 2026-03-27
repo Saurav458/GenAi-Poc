@@ -1,0 +1,21 @@
+{
+    "colors": {
+        "primary": "#FF0000",
+        "secondary": "#64748b",
+        "background": "#f8fafc",
+        "error": "#dc2626"
+    },
+    "spacing": {
+        "sm": "8px",
+        "md": "16px",
+        "lg": "24px"
+    },
+    "radius": {
+        "sm": "4px",
+        "md": "8px"
+    },
+    "typography": {
+        "heading": "20px",
+        "body": "14px"
+    }
+}

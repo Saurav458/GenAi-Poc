@@ -2,20 +2,32 @@
 
 import Sidebar from "./sidebar";
 import Navbar from "./navbar";
+import { useState } from "react";
 
 export default function AppShell({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  const [collapsed, setCollapsed] = useState(false);
+
   return (
-    <div className="flex">
+    <div className="flex h-screen bg-muted/40">
+
+      {/* Sidebar */}
       <Sidebar />
 
-      <div className="flex-1">
+      {/* Right Section */}
+      <div className="flex flex-col flex-1">
+
+        {/* Navbar */}
         <Navbar />
 
-        <main className="p-6">{children}</main>
+        {/* Main Content */}
+        <main className="flex-1 overflow-auto p-6">
+          {children}
+        </main>
+
       </div>
     </div>
   );
